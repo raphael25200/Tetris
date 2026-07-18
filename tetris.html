@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <title>Tetris</title>
+        <script src="tetris.js"></script>
+
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=PixelOperator&display=swap" rel="stylesheet">
+        <style>
+            body {
+                font-family: 'PixelOperator', sans-serif;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div id="mainContainer">
+            <div id="canvasContainer"></div>
+            <div id="sousContainer">
+                <canvas id="nextShapeCanvas"></canvas> <!-- Canvas pour afficher la prochaine forme -->
+                <div id="infoContainer">
+                    <p id="linesDisplay">Lignes : <br>0</p>
+                    <p id="levelDisplay">Niveau : <br>1</p>
+                    <p id="pointsDisplay">Points :<br>0</p>
+                    <audio controls src="son/tetristheme.mp3" autoplay loop></audio>
+                </div>
+            </div>
+        </div>
+
+    </body>
+</html>

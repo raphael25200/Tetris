@@ -1,0 +1,69 @@
+/* Centrer le canvas et définir la taille */
+body {
+    /* Chemin vers ton image d'arrière-plan */
+    background-image: url('images/brick-background-set-3-vector.jpg');
+    background-size: cover; /* Ajuste l'image pour couvrir tout l'arrière-plan */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Évite que l'image se répète */
+    height: 100vh; /* Prend toute la hauteur de la fenêtre */
+    margin: 0; /* Supprime les marges par défaut */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-image 1s ease-in-out;
+}
+
+#canvasContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+#mainContainer {
+    display: flex; /* Arrange les enfants côte à côte */
+    align-items: center; /* Aligne les enfants en haut */
+    width: 600px;
+}
+
+/* Style du canvas */
+canvas {
+    background-color: rgba(255, 255, 255, 0.8); /* Couleur blanche pour le canevas */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); /* Ombre intérieure pour une légère texture */
+    border: 0.5px solid #f0f0f0; /* Bordure légère comme un cadre de papier */
+}
+
+#infoContainer {
+    text-align: center;
+    border-radius: 15px;
+    width: 200px;
+}
+
+#linesDisplay, #levelDisplay, #pointsDisplay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    border: 0.5px solid #f0f0f0;
+    border-radius: 15px;
+    height: 60px;
+}
+
+#sousContainer {
+    display: flex; /* Arrange les enfants côte à côte */
+    flex-direction: column;
+    justify-content: center; /* Centre verticalement */
+    align-items: center; /* Aligne les enfants en haut */
+    width: 300px;
+}
+
+#nextShapeCanvas {
+    background-color: #ffffff;
+    border-radius: 100px;
+    display: block; /* Permet d'utiliser margin auto */
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
